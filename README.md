@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+> Vault Bridge development has moved to **[katana-network/vault-bridge](https://github.com/katana-network/vault-bridge)**, which is now the canonical repository, maintained by Katana. Please use it for the latest source, releases, and issues.
+
 <div align="center">
 
 # Vault Bridge
